@@ -1,3 +1,14 @@
+## 서버 설치
+1. Install Node.js(>= 4.0.0) and NPM, PM2
+2. git clone https://github.com/wafflestudio/Siksha-Server.git
+3. cd Siksha-Server
+4. npm install
+
+
+## 서버 실행
+프로젝트 root 폴더에서 sh ./start.sh를 실행
+
+
 ## 서버 운영
 ### primary server(와플스튜디오 linode 서버)
 * 현재 node.js(v0.12.7, v4.0.0)에서 운영하고 있습니다. 현재 node.js의 버전이 v5.4.0까지 나온 관계로, 버전 업그레이드와 그에 맞춘 서버 코드의 업그레이드가 필요합니다. 이용 중인 node.js 버전이 두 개인 이유는 현재 siksha-old라는 프로세스 명의 서버와 siksha라는 프로세스명의 서버, 총 2개의 서버가 운영 중이기 때문입니다.
@@ -12,13 +23,16 @@
 - primary 서버에 문제가 생길 것을 대비해 secondary 서버를 두었습니다. 앱은 primary 서버에 먼저 요청을 넣은 뒤, 서버의 응답이 올바르지 않으면 secondary 서버에 요청을 넣게 됩니다.
 - secondary 서버는 현재 이전 개발자의 개인 서버를 이용하고 있습니다. 이후에 맡을 개발팀이 새로운 secondary 서버를 찾아 이용했으면 좋겠습니다. 개인 서버 마련이 힘들다면, 와플 dev 서버를 이용해도 괜찮을 것 같습니다.
 
-## 서버 실행
-* 프로젝트 root 폴더에서 sh ./start.sh를 실행 
-
 
 ## 서버 api routing
 * siksha-old는 프로젝트 root 폴더에서 config/routes.js 참고
 * siksha는 프로젝트 root 폴더에서 routes/index.js를 참고
+
+
+## 앞으로 해야할 일
+* siksha-old와 siksha 통합
+* 서버 업그레이드 시 version 명시
+* secondary 서버 마련
 
 
 ## 식샤 server 초기 개발진
