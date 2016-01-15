@@ -12,10 +12,13 @@
 - primary 서버에 문제가 생길 것을 대비해 secondary 서버를 두었습니다. 앱은 primary 서버에 먼저 요청을 넣은 뒤, 서버의 응답이 올바르지 않으면 secondary 서버에 요청을 넣게 됩니다.
 - secondary 서버는 현재 이전 개발자의 개인 서버를 이용하고 있습니다. 이후에 맡을 개발팀이 새로운 secondary 서버를 찾아 이용했으면 좋겠습니다. 개인 서버 마련이 힘들다면, 와플 dev 서버를 이용해도 괜찮을 것 같습니다.
 
+## 서버 실행
+* 프로젝트 root 폴더에서 sh ./start.sh를 실행 
 
-## routing
-* siksha-old는 프로젝트 root 폴더에서 config/routes.js를 참고하세요.
-* siksha는 프로젝트 root 폴더에서 routes/index.js를 참고하세요.
+
+## 서버 api routing
+* siksha-old는 프로젝트 root 폴더에서 config/routes.js 참고
+* siksha는 프로젝트 root 폴더에서 routes/index.js를 참고
 
 
 ## 식샤 server 초기 개발진
